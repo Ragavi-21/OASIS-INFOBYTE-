@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tech Startup Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f7f9fc;
+      color: #1a1a1a;
+    }
+
+    header {
+      background: #e0f2f1;
+      padding: 60px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      padding: 20px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #004d40;
+    }
+
+    .hero-text p {
+      margin-top: 15px;
+      font-size: 1.1rem;
+      color: #333;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #00796b;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .hero-img img {
+      max-width: 400px;
+      border-radius: 12px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+    }
+
+    .card img {
+      width: 80px;
+      margin-bottom: 20px;
+    }
+
+    .stats {
+      background-image: url("https://images.unsplash.com/photo-1504384308090-c894fdcc538d");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .stats h2 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .stats p {
+      font-size: 1.2rem;
+    }
+
+    footer {
+      padding: 25px;
+      background: #263238;
+      color: #fff;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-img img {
+        margin-top: 30px;
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="hero-text">
+      <h1>Innovate. Build. Launch.</h1>
+      <p>We help startups and entrepreneurs bring their ideas to life with cutting-edge technology and beautiful design.</p>
+      <a href="#" class="btn">Get Started</a>
+    </div>
+    <div class="hero-img">
+      <img src="https://img.freepik.com/free-vector/app-development-banner_33099-1720.jpg" alt="Startup Image">
+    </div>
+  </header>
+
+  <section>
+    <div class="features">
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2721/2721270.png" alt="Web Dev" />
+        <h3>Custom Web Development</h3>
+        <p>Responsive and modern websites built for your brand and goals.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/1041/1041885.png" alt="App Dev" />
+        <h3>Mobile App Solutions</h3>
+        <p>Cross-platform mobile apps with fast performance and great UX.</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4149/4149656.png" alt="Cloud" />
+        <h3>Cloud Integration</h3>
+        <p>Secure and scalable cloud services to power your growth.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/747/747376.png" alt="Security" />
+      <h3>Secure & Scalable</h3>
+      <p>We use top security standards and scalable architecture.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="User Friendly" />
+      <h3>User-Centered Design</h3>
+      <p>Every product is built with the end-user experience in mind.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/4781/4781513.png" alt="Fast" />
+      <h3>Fast & Reliable Delivery</h3>
+      <p>Agile teams focused on quick delivery and high quality.</p>
+    </div>
+  </section>
+
+  <section class="stats">
+    <h2>Trusted by 150+ startups in 25+ countries</h2>
+    <p>Join our global tech community. Let's build the future together!</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TechStartup</p>
+  </footer>
+
+</body>
+</html>
